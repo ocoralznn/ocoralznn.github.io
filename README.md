@@ -1,2 +1,1 @@
-# ocoralznn.github.io
-Everything ME
+Hello! What you doing here? Anyways, this is empty... Go somewhere else.
